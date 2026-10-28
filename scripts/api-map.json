@@ -231,6 +231,38 @@
     "Girona": {
       "id": 547,
       "name": "Girona"
+    },
+    "Wolfsburg": {
+      "id": 161,
+      "name": "VfL Wolfsburg"
+    },
+    "Genoa": {
+      "id": 495,
+      "name": "Genoa"
+    },
+    "Lille": {
+      "id": 79,
+      "name": "Lille"
+    },
+    "Toulouse": {
+      "id": 96,
+      "name": "Toulouse"
+    },
+    "Porto": {
+      "id": 20782,
+      "name": "Porto"
+    },
+    "Fenerbahce": {
+      "id": 611,
+      "name": "Fenerbahçe"
+    },
+    "New England": {
+      "id": 1609,
+      "name": "New England Revolution"
+    },
+    "Inter Miami": {
+      "id": 9568,
+      "name": "Inter Miami"
     }
   },
   "players": {
@@ -260,6 +292,7 @@
     "Joan Martinez|Real Madrid": 443596,
     "David Jimenez|Real Madrid": 330436,
     "Diego Aguado|Real Madrid": 451355,
-    "Kayden Wolff|Ajax": 412868
+    "Kayden Wolff|Ajax": 412868,
+    "Bence Dardai|Wolfsburg": 380503
   }
 }
