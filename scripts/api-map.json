@@ -263,6 +263,58 @@
     "Inter Miami": {
       "id": 9568,
       "name": "Inter Miami"
+    },
+    "Club Brugge": {
+      "id": 569,
+      "name": "Club Brugge KV"
+    },
+    "Celtic": {
+      "id": 247,
+      "name": "Celtic"
+    },
+    "Hearts": {
+      "id": 6771,
+      "name": "Hearts U21"
+    },
+    "Salzburg": {
+      "id": 571,
+      "name": "Red Bull Salzburg"
+    },
+    "AC Milan": {
+      "id": 489,
+      "name": "AC Milan"
+    },
+    "Benfica": {
+      "id": 211,
+      "name": "Benfica"
+    },
+    "Sheffield United": {
+      "id": 15407,
+      "name": "Sheffield United W"
+    },
+    "Galatasaray": {
+      "id": 645,
+      "name": "Galatasaray"
+    },
+    "DC United": {
+      "id": 1615,
+      "name": "DC United"
+    },
+    "Koln": {
+      "id": 192,
+      "name": "1. FC Köln"
+    },
+    "Inter": {
+      "id": 505,
+      "name": "Inter"
+    },
+    "Feyenoord": {
+      "id": 209,
+      "name": "Feyenoord"
+    },
+    "Norwich": {
+      "id": 71,
+      "name": "Norwich"
     }
   },
   "players": {
@@ -293,6 +345,7 @@
     "David Jimenez|Real Madrid": 330436,
     "Diego Aguado|Real Madrid": 451355,
     "Kayden Wolff|Ajax": 412868,
-    "Bence Dardai|Wolfsburg": 380503
+    "Bence Dardai|Wolfsburg": 380503,
+    "Tiago Parente|Benfica": 412743
   }
 }
