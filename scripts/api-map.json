@@ -315,6 +315,18 @@
     "Norwich": {
       "id": 71,
       "name": "Norwich"
+    },
+    "Nordsjaelland": {
+      "id": 398,
+      "name": "FC Nordsjaelland"
+    },
+    "Anderlecht": {
+      "id": 554,
+      "name": "Anderlecht"
+    },
+    "Genk": {
+      "id": 742,
+      "name": "Genk"
     }
   },
   "players": {
